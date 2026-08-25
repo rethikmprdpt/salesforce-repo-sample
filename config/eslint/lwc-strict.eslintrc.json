@@ -1,0 +1,8 @@
+{
+  "description": "Optional stricter LWC ruleset a squad can opt into by extending this from a package-local .eslintrc.json. Not applied repo-wide by default — the root .eslintrc.json's @salesforce/eslint-config-lwc/recommended is the enforced baseline in Copado's static analysis gate.",
+  "extends": ["@salesforce/eslint-config-lwc/recommended"],
+  "rules": {
+    "no-console": "error",
+    "@lwc/lwc/no-async-operation": "error"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "packageDirectories": [
+    {
+      "path": "packages/nw-core",
+      "package": "nw-core",
+      "versionName": "ver 1.0",
+      "versionNumber": "1.0.0.NEXT",
+      "default": true
+    },
+    {
+      "path": "packages/nw-subscriber-account",
+      "package": "nw-subscriber-account",
+      "versionName": "ver 1.0",
+      "versionNumber": "1.0.0.NEXT",
+      "dependencies": [
+        { "package": "nw-core", "versionNumber": "1.0.0.LATEST" }
+      ],
+      "default": false
+    },
+    {
+      "path": "packages/nw-order-provisioning",
+      "package": "nw-order-provisioning",
+      "versionName": "ver 1.0",
+      "versionNumber": "1.0.0.NEXT",
+      "dependencies": [
+        { "package": "nw-core", "versionNumber": "1.0.0.LATEST" },
+        { "package": "nw-subscriber-account", "versionNumber": "1.0.0.LATEST" }
+      ],
+      "default": false
+    },
+    {
+      "path": "packages/nw-care-field-service",
+      "package": "nw-care-field-service",
+      "versionName": "ver 1.0",
+      "versionNumber": "1.0.0.NEXT",
+      "dependencies": [
+        { "package": "nw-core", "versionNumber": "1.0.0.LATEST" },
+        { "package": "nw-subscriber-account", "versionNumber": "1.0.0.LATEST" }
+      ],
+      "default": false
+    },
+    {
+      "path": "packages/nw-retention-loyalty",
+      "package": "nw-retention-loyalty",
+      "versionName": "ver 1.0",
+      "versionNumber": "1.0.0.NEXT",
+      "dependencies": [
+        { "package": "nw-core", "versionNumber": "1.0.0.LATEST" },
+        { "package": "nw-subscriber-account", "versionNumber": "1.0.0.LATEST" },
+        { "package": "nw-care-field-service", "versionNumber": "1.0.0.LATEST" }
+      ],
+      "default": false
+    },
+    {
+      "path": "packages/nw-integration-mocks",
+      "package": "nw-integration-mocks",
+      "versionName": "ver 1.0",
+      "versionNumber": "1.0.0.NEXT",
+      "dependencies": [
+        { "package": "nw-core", "versionNumber": "1.0.0.LATEST" },
+        { "package": "nw-order-provisioning", "versionNumber": "1.0.0.LATEST" }
+      ],
+      "default": false
+    }
+  ],
+  "namespace": "",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "61.0",
+  "packageAliases": {
+    "nw-core": "0Ho000000000000AAA",
+    "nw-subscriber-account": "0Ho000000000001AAA",
+    "nw-order-provisioning": "0Ho000000000002AAA",
+    "nw-care-field-service": "0Ho000000000003AAA",
+    "nw-retention-loyalty": "0Ho000000000004AAA",
+    "nw-integration-mocks": "0Ho000000000005AAA"
+  }
+}

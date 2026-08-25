@@ -1,0 +1,17 @@
+{
+  "orgName": "NorthWave Communications - Squad Scratch Org",
+  "edition": "Developer",
+  "features": ["EnableSetPasswordInApi", "ServiceCloud", "OmniChannel"],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    },
+    "mobileSettings": {
+      "enableS1EncryptedStoragePref2": false
+    },
+    "orgPreferenceSettings": {
+      "s1DesktopEnabled": true,
+      "compileOnDeploy": true
+    }
+  }
+}

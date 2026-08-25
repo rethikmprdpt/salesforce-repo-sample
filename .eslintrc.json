@@ -1,0 +1,17 @@
+{
+  "root": true,
+  "extends": ["@salesforce/eslint-config-lwc/recommended"],
+  "env": {
+    "es2021": true
+  },
+  "parserOptions": {
+    "ecmaVersion": 2021,
+    "sourceType": "module"
+  },
+  "overrides": [
+    {
+      "files": ["**/__tests__/**"],
+      "extends": ["@salesforce/eslint-config-lwc/jest"]
+    }
+  ]
+}

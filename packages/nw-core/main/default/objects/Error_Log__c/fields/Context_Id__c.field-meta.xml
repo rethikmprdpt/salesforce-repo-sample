@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Context_Id__c</fullName>
+    <label>Context Id</label>
+    <type>Text</type>
+    <length>255</length>
+    <description>Free-form identifier for the job/request that produced this log (e.g. AsyncApexJobId, correlation id).</description>
+</CustomField>

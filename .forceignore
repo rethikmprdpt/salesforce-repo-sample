@@ -1,0 +1,15 @@
+# SFDX source push/pull & Copado retrieval ignore rules
+
+**/jsconfig.json
+**/.eslintrc.json
+**/__tests__/**
+
+# LWC config files
+**/*.config.json
+
+# Package manifests handled by CI, not org retrieval
+**/package.json
+**/package-lock.json
+
+# Scratch-org-only demo data plans should never round-trip from a real org
+data/plans/**
