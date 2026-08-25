@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="Provisioning Status" icon-name="standard:orders">
+        <div class="slds-p-horizontal_medium">
+            <template if:true={errorMessage}>
+                <p class="slds-text-color_error">{errorMessage}</p>
+            </template>
+            <lightning-badge label={status}></lightning-badge>
+            <p class="slds-text-body_small slds-m-top_x-small">
+                Live updates via Provisioning_Event__e — no page refresh needed.
+            </p>
+        </div>
+    </lightning-card>
+</template>

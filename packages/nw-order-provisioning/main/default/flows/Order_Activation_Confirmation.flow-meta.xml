@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>61.0</apiVersion>
+    <interviewLabel>Order Activation Confirmation {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Order Activation Confirmation</label>
+    <processType>Flow</processType>
+    <status>Active</status>
+    <description>Screen flow launched from the Order record page action bar. Confirms the requested install date with the agent before flipping Provisioning_Status__c to Submitted, which kicks off OrderTriggerHandler's async provisioning (OssBssCalloutService).</description>
+    <variables>
+        <name>recordId</name>
+        <dataType>String</dataType>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_Order</targetReference>
+        </connector>
+    </start>
+    <recordLookups>
+        <name>Get_Order</name>
+        <label>Get Order</label>
+        <locationX>176</locationX>
+        <locationY>134</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Confirm_Install_Date</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>recordId</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Order</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <screens>
+        <name>Confirm_Install_Date</name>
+        <label>Confirm Install Date</label>
+        <locationX>176</locationX>
+        <locationY>266</locationY>
+        <allowBack>true</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <connector>
+            <targetReference>Submit_Order</targetReference>
+        </connector>
+        <fields>
+            <name>Confirmation_Display</name>
+            <fieldText>&lt;p&gt;Confirm the requested install date before submitting this order for provisioning. Once submitted, NorthWave&apos;s OSS/BSS system will be notified automatically.&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+        </fields>
+    </screens>
+    <recordUpdates>
+        <name>Submit_Order</name>
+        <label>Submit Order</label>
+        <locationX>176</locationX>
+        <locationY>398</locationY>
+        <inputAssignments>
+            <field>Provisioning_Status__c</field>
+            <value>
+                <stringValue>Submitted</stringValue>
+            </value>
+        </inputAssignments>
+        <object>Order</object>
+        <reference>Get_Order</reference>
+    </recordUpdates>
+</Flow>

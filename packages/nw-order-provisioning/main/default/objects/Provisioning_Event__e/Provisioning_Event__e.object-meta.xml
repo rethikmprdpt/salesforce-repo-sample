@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deploymentStatus>Deployed</deploymentStatus>
+    <eventType>HighVolume</eventType>
+    <label>Provisioning Event</label>
+    <pluralLabel>Provisioning Events</pluralLabel>
+    <publishBehavior>PublishAfterCommit</publishBehavior>
+    <description>Async provisioning status update, published either by the real OSS/BSS system's callback (via MockOssBssCallbackResource in a demo/test org) or internally after a callout succeeds. Consumed by ProvisioningEventTriggerHandler and the provisioningStatusTracker LWC via empApi.</description>
+</CustomObject>

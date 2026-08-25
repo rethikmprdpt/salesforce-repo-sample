@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Provisioning Request</label>
+    <pluralLabel>Provisioning Requests</pluralLabel>
+    <nameField>
+        <type>AutoNumber</type>
+        <label>Provisioning Request Number</label>
+        <displayFormat>PROV-{0000000}</displayFormat>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ControlledByParent</sharingModel>
+    <description>One outbound async request to the external OSS/BSS system for a given Order, sent by OssBssCalloutService.</description>
+</CustomObject>
