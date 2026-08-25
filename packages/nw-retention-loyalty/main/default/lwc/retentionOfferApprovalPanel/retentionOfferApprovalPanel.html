@@ -1,0 +1,30 @@
+<template>
+    <lightning-card title="Retention Offer" icon-name="standard:discount">
+        <div class="slds-p-horizontal_medium">
+            <lightning-input
+                type="number"
+                label="Discount Percent"
+                value={discountPercent}
+                onchange={handleDiscountChange}
+            ></lightning-input>
+            <lightning-textarea
+                label="Justification"
+                value={justification}
+                onchange={handleJustificationChange}
+            ></lightning-textarea>
+
+            <div class="slds-m-top_medium">
+                <lightning-button
+                    variant="brand"
+                    label="Submit Offer"
+                    disabled={isSubmitDisabled}
+                    onclick={handleSubmit}
+                ></lightning-button>
+            </div>
+
+            <template if:true={status}>
+                <p class="slds-m-top_small"><strong>Status:</strong> {status}</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

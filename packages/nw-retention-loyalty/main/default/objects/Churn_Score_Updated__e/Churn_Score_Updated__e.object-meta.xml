@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deploymentStatus>Deployed</deploymentStatus>
+    <eventType>StandardVolume</eventType>
+    <label>Churn Score Updated</label>
+    <pluralLabel>Churn Score Updated Events</pluralLabel>
+    <publishBehavior>PublishAfterCommit</publishBehavior>
+    <description>Published once per Account at the end of ChurnRiskScoringBatch, carrying the account's average churn score across its active subscriptions. Consumed by the churnRiskDashboard LWC for live refresh.</description>
+</CustomObject>

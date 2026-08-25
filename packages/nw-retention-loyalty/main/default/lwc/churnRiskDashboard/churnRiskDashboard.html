@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="At-Risk Subscribers" icon-name="standard:opportunity">
+        <div class="slds-p-horizontal_medium">
+            <template if:true={error}>
+                <p class="slds-text-color_error">Unable to load churn risk data.</p>
+            </template>
+            <lightning-datatable
+                key-field="id"
+                data={rows}
+                columns={columns}
+                onrowaction={handleRowAction}
+                hide-checkbox-column
+            ></lightning-datatable>
+        </div>
+    </lightning-card>
+</template>

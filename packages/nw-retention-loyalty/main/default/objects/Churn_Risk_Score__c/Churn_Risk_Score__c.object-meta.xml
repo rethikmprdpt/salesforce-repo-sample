@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Churn Risk Score</label>
+    <pluralLabel>Churn Risk Scores</pluralLabel>
+    <nameField>
+        <type>AutoNumber</type>
+        <label>Score Number</label>
+        <displayFormat>CRS-{0000000}</displayFormat>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Read</sharingModel>
+    <description>Latest churn-risk heuristic score for a Subscription__c, upserted nightly by ChurnRiskScoringBatch.</description>
+</CustomObject>

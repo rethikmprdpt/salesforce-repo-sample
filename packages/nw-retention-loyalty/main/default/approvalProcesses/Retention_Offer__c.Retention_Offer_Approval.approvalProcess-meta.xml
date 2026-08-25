@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ApprovalProcess xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <allowRecall>true</allowRecall>
+    <allowedSubmitters>
+        <type>owner</type>
+    </allowedSubmitters>
+    <approvalStep>
+        <allowDelegate>true</allowDelegate>
+        <approvalActions>
+            <fieldUpdates>Set_Approved</fieldUpdates>
+        </approvalActions>
+        <assignedApprover>
+            <approver>
+                <type>relatedUserApprover</type>
+                <relatedUserApprover>
+                    <field>Subscription__r.Account__r.Owner</field>
+                </relatedUserApprover>
+            </approver>
+            <whenMultipleApprovers>FirstResponse</whenMultipleApprovers>
+        </assignedApprover>
+        <label>Manager Review</label>
+        <name>Manager_Review</name>
+        <rejectionActions>
+            <fieldUpdates>Set_Rejected</fieldUpdates>
+        </rejectionActions>
+    </approvalStep>
+    <emailTemplate>unfiled$public/DiscountOfferApprovalRequest</emailTemplate>
+    <enableMobileDeviceAccess>true</enableMobileDeviceAccess>
+    <entryCriteria>
+        <criteriaItems>
+            <field>Retention_Offer__c.Discount_Percent__c</field>
+            <operation>greaterThan</operation>
+            <value>10</value>
+        </criteriaItems>
+        <booleanFilter>1</booleanFilter>
+    </entryCriteria>
+    <finalApprovalRecordLock>true</finalApprovalRecordLock>
+    <finalRejectionRecordLock>false</finalRejectionRecordLock>
+    <initialSubmissionActions>
+        <fieldUpdates>Set_Pending_Approval</fieldUpdates>
+    </initialSubmissionActions>
+    <label>Retention Offer Approval</label>
+    <processOrder>1</processOrder>
+    <recordEditability>AdminOrCurrentApprover</recordEditability>
+    <showApprovalHistory>true</showApprovalHistory>
+    <description>Offers at or below 10% discount are auto-approved directly in RetentionOfferService without entering this process at all (see that class). Anything above 10% routes to the subscription's Account Owner for a single approval step. Entry criteria is a belt-and-suspenders check in case this process is ever submitted for a low-discount offer some other way.</description>
+</ApprovalProcess>

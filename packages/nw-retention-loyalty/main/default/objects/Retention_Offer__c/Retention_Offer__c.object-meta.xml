@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Retention Offer</label>
+    <pluralLabel>Retention Offers</pluralLabel>
+    <nameField>
+        <type>AutoNumber</type>
+        <label>Offer Number</label>
+        <displayFormat>OFFER-{0000000}</displayFormat>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Read</sharingModel>
+    <description>Discount/offer proposed to retain an at-risk Subscription__c. Routed through the Retention_Offer_Approval approval process.</description>
+</CustomObject>

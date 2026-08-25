@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Risk_Factors__c</fullName>
+    <label>Risk Factors</label>
+    <type>LongTextArea</type>
+    <length>4096</length>
+    <visibleLines>5</visibleLines>
+    <description>Human-readable summary of contributing factors, e.g. "2 open cases in last 30 days; no add-ons; plan price above tier average".</description>
+</CustomField>
