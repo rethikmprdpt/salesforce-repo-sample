@@ -1,0 +1,23 @@
+<template>
+    <lightning-card title="Subscription History" icon-name="standard:timesheet_entry">
+        <div class="slds-p-horizontal_medium">
+            <template if:true={error}>
+                <p class="slds-text-color_error">Unable to load subscription history.</p>
+            </template>
+
+            <template if:false={hasSubscriptions}>
+                <p>No subscriptions found for this account.</p>
+            </template>
+
+            <template for:each={subscriptions} for:item="sub">
+                <div key={sub.id} class="slds-box slds-box_x-small slds-m-bottom_x-small">
+                    <p><strong>{sub.planName}</strong> — {sub.status}</p>
+                    <p class="slds-text-body_small">
+                        {sub.startDate} to <template if:true={sub.endDate}>{sub.endDate}</template
+                        ><template if:false={sub.endDate}>present</template> · ${sub.monthlyPrice}/mo
+                    </p>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

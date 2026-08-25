@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>External_Subscription_Id__c</fullName>
+    <label>External Subscription Id</label>
+    <type>Text</type>
+    <length>100</length>
+    <externalId>true</externalId>
+    <description>Id assigned by the OSS/BSS system once this subscription is provisioned; set asynchronously by nw-order-provisioning.</description>
+</CustomField>

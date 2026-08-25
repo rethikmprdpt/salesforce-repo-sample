@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Billing Account Link</label>
+    <pluralLabel>Billing Account Links</pluralLabel>
+    <nameField>
+        <type>AutoNumber</type>
+        <label>Billing Link Number</label>
+        <displayFormat>BAL-{0000000}</displayFormat>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ControlledByParent</sharingModel>
+    <description>Pointer from an Account to its record in the external billing system. No billing logic (invoices, payments, rating) lives in Salesforce.</description>
+</CustomObject>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Service Plan</label>
+    <pluralLabel>Service Plans</pluralLabel>
+    <nameField>
+        <type>Text</type>
+        <label>Plan Name</label>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Read</sharingModel>
+    <description>Catalog of sellable telecom plans (mobile/broadband/TV/bundle) a Subscription__c is created against.</description>
+</CustomObject>
