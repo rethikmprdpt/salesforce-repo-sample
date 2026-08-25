@@ -1,0 +1,40 @@
+{
+  "records": [
+    {
+      "attributes": { "type": "Subscription__c", "referenceId": "SubscriptionRef1" },
+      "Account__c": "@AccountRef1",
+      "Service_Plan__c": "@PlanRef2",
+      "Status__c": "Active",
+      "Start_Date__c": "2023-02-14",
+      "Monthly_Price__c": 49.99,
+      "External_Subscription_Id__c": "SUB-00001"
+    },
+    {
+      "attributes": { "type": "Subscription__c", "referenceId": "SubscriptionRef2" },
+      "Account__c": "@AccountRef1",
+      "Service_Plan__c": "@PlanRef1",
+      "Status__c": "Active",
+      "Start_Date__c": "2023-02-14",
+      "Monthly_Price__c": 29.99,
+      "External_Subscription_Id__c": "SUB-00002"
+    },
+    {
+      "attributes": { "type": "Subscription__c", "referenceId": "SubscriptionRef3" },
+      "Account__c": "@AccountRef2",
+      "Service_Plan__c": "@PlanRef3",
+      "Status__c": "Active",
+      "Start_Date__c": "2022-11-01",
+      "Monthly_Price__c": 109.99,
+      "External_Subscription_Id__c": "SUB-00003"
+    },
+    {
+      "attributes": { "type": "Subscription__c", "referenceId": "SubscriptionRef4" },
+      "Account__c": "@AccountRef4",
+      "Service_Plan__c": "@PlanRef3",
+      "Status__c": "Active",
+      "Start_Date__c": "2020-01-15",
+      "Monthly_Price__c": 104.99,
+      "External_Subscription_Id__c": "SUB-00013"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+External_Account_Id,Name,Record_Type,Billing_City,Billing_State,Industry
+ACCT-0001,Rivera Household,Household,Riverside,CA,
+ACCT-0002,Nakamura Household,Household,Portland,OR,
+ACCT-0003,Okafor Household,Household,Austin,TX,
+ACCT-0004,Sundberg Household,Household,Minneapolis,MN,
+ACCT-0005,Alvarado Household,Household,Denver,CO,
+ACCT-0006,Whitfield Household,Household,Columbus,OH,
+ACCT-0007,Delgado Household,Household,Tampa,FL,
+ACCT-0008,Kowalski Household,Household,Buffalo,NY,
+ACCT-0009,Mercer Household,Household,Boise,ID,
+ACCT-0010,Bhatt Household,Household,Raleigh,NC,
+ACCT-0011,Sierra Logistics Co,Business,Riverside,CA,Telecommunications
+ACCT-0012,Harborview Dental Group,Business,Portland,OR,
+ACCT-0013,Redstone Construction LLC,Business,Austin,TX,
+ACCT-0014,Maple Ridge School District,Business,Minneapolis,MN,
+ACCT-0015,Lakeside Veterinary Clinic,Business,Denver,CO,

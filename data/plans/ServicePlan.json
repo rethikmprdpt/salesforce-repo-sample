@@ -1,0 +1,26 @@
+{
+  "records": [
+    {
+      "attributes": { "type": "Service_Plan__c", "referenceId": "PlanRef1" },
+      "Name": "Mobile Basic",
+      "Plan_Type__c": "Mobile",
+      "Monthly_Price__c": 29.99,
+      "Data_Allowance_GB__c": 10,
+      "Is_Active__c": true
+    },
+    {
+      "attributes": { "type": "Service_Plan__c", "referenceId": "PlanRef2" },
+      "Name": "Broadband 300",
+      "Plan_Type__c": "Broadband",
+      "Monthly_Price__c": 49.99,
+      "Is_Active__c": true
+    },
+    {
+      "attributes": { "type": "Service_Plan__c", "referenceId": "PlanRef3" },
+      "Name": "Home Bundle (Broadband + TV)",
+      "Plan_Type__c": "Bundle",
+      "Monthly_Price__c": 109.99,
+      "Is_Active__c": true
+    }
+  ]
+}

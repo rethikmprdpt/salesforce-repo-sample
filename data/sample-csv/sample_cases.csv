@@ -1,0 +1,11 @@
+Account_External_Id,Subject,Status,Priority,Description
+ACCT-0001,No internet connection since this morning,New,High,Customer in the Riverside District reports total outage since 7am.
+ACCT-0002,Billing question about last invoice,New,Medium,Customer wants clarification on a proration charge.
+ACCT-0003,Mobile data much slower than expected,Working,Medium,Speed test shows well below plan allowance.
+ACCT-0004,Requesting broadband plan upgrade,New,Low,Customer wants to move from Broadband 300 to Broadband 1 Gig.
+ACCT-0005,Router keeps disconnecting,New,High,Intermittent drops several times per day, needs technician visit.
+ACCT-0006,Cancel mobile line,Closed,Low,Customer moved out of coverage area; line cancelled.
+ACCT-0007,TV channels missing after outage,Working,Medium,Several premium channels not restored after the Riverside District outage.
+ACCT-0008,Question about loyalty points,New,Low,Customer asking how to redeem points balance.
+ACCT-0009,Repeated call drops on mobile line,Working,High,Third report this month of dropped calls in the same area.
+ACCT-0011,Business fiber installation delay,New,High,Sierra Logistics needs updated install date for new business line.

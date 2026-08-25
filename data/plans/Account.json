@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "attributes": { "type": "Account", "referenceId": "AccountRef1" },
+      "Name": "Rivera Household",
+      "External_Account_Id__c": "ACCT-0001"
+    },
+    {
+      "attributes": { "type": "Account", "referenceId": "AccountRef2" },
+      "Name": "Nakamura Household",
+      "External_Account_Id__c": "ACCT-0002"
+    },
+    {
+      "attributes": { "type": "Account", "referenceId": "AccountRef3" },
+      "Name": "Okafor Household",
+      "External_Account_Id__c": "ACCT-0003"
+    },
+    {
+      "attributes": { "type": "Account", "referenceId": "AccountRef4" },
+      "Name": "Sierra Logistics Co",
+      "External_Account_Id__c": "ACCT-0011",
+      "Industry": "Telecommunications"
+    }
+  ]
+}

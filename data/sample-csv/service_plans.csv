@@ -1,0 +1,9 @@
+External_Plan_Id,Name,Plan_Type,Monthly_Price,Data_Allowance_GB,Is_Active
+PLAN-MOBILE-BASIC,Mobile Basic,Mobile,29.99,10,true
+PLAN-MOBILE-UNLIMITED,Mobile Unlimited,Mobile,59.99,,true
+PLAN-BROADBAND-300,Broadband 300,Broadband,49.99,,true
+PLAN-BROADBAND-1GIG,Broadband 1 Gig,Broadband,79.99,,true
+PLAN-TV-STANDARD,TV Standard,TV,39.99,,true
+PLAN-TV-PREMIUM,TV Premium,TV,69.99,,true
+PLAN-BUNDLE-HOME,Home Bundle (Broadband + TV),Bundle,109.99,,true
+PLAN-BUNDLE-LEGACY,Legacy Triple Play,Bundle,129.99,,false
