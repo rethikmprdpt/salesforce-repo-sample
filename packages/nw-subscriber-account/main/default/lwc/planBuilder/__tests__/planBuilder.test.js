@@ -11,7 +11,10 @@ jest.mock(
 
 jest.mock(
     '@salesforce/apex/SubscriptionService.getActivePlans',
-    () => ({ default: jest.fn() }),
+    () => {
+        const { createApexTestWireAdapter } = require('@salesforce/sfdx-lwc-jest');
+        return { default: createApexTestWireAdapter(jest.fn()) };
+    },
     { virtual: true }
 );
 
@@ -28,20 +31,16 @@ describe('c-plan-builder', () => {
     });
 
     it('renders the loaded service plans as combobox options', async () => {
-        getActivePlans.emit = undefined; // not using wire-service adapter mock helper here
         const element = createElement('c-plan-builder', { is: PlanBuilder });
         element.recordId = '001000000000001';
         document.body.appendChild(element);
 
-        // Manually invoke the wired handler shape used by the component under test.
-        element.plans = MOCK_PLANS.map((plan) => ({
-            label: `${plan.Name} (${plan.Plan_Type__c}) — $${plan.Monthly_Price__c}/mo`,
-            value: plan.Id
-        }));
+        getActivePlans.emit(MOCK_PLANS);
         await Promise.resolve();
 
         const combobox = element.shadowRoot.querySelector('lightning-combobox[name="servicePlan"]');
         expect(combobox).not.toBeNull();
+        expect(combobox.options).toHaveLength(1);
     });
 
     it('disables the submit button until a plan is selected', () => {
@@ -60,12 +59,16 @@ describe('c-plan-builder', () => {
         element.recordId = '001000000000001';
         document.body.appendChild(element);
 
+        getActivePlans.emit(MOCK_PLANS);
+        await Promise.resolve();
+
         const combobox = element.shadowRoot.querySelector('lightning-combobox[name="servicePlan"]');
         combobox.dispatchEvent(new CustomEvent('change', { detail: { value: '01t000000000001' } }));
         await Promise.resolve();
 
         const button = element.shadowRoot.querySelector('lightning-button');
         button.click();
+        await Promise.resolve();
         await Promise.resolve();
 
         expect(createSubscription).toHaveBeenCalledWith(

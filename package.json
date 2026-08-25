@@ -12,7 +12,7 @@
     "prettier:verify": "prettier --check \"packages/**/*.{cls,trigger,cmp,component,page,xml,js,json,html}\""
   },
   "devDependencies": {
-    "@lwc/eslint-plugin-lwc": "^1.9.1",
+    "@lwc/eslint-plugin-lwc": "^2.0.0",
     "@prettier/plugin-xml": "^3.4.1",
     "@salesforce/eslint-config-lwc": "^3.6.0",
     "@salesforce/eslint-plugin-lightning": "^1.0.0",
