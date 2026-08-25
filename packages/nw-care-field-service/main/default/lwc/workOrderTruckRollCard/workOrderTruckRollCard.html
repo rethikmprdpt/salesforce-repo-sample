@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="Truck Roll" icon-name="standard:work_order">
+        <div class="slds-p-horizontal_medium">
+            <template if:true={hasData}>
+                <p><strong>Status:</strong> {status}</p>
+                <p><strong>Reason:</strong> {truckRollReason}</p>
+            </template>
+            <template if:false={hasData}>
+                <p>Loading truck roll details…</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

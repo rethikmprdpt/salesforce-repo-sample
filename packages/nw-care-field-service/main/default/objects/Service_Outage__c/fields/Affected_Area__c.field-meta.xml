@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Affected_Area__c</fullName>
+    <label>Affected Area</label>
+    <type>Text</type>
+    <length>255</length>
+    <description>Free-form area/region description, e.g. a city or network node id, used for simple case-to-outage correlation.</description>
+</CustomField>

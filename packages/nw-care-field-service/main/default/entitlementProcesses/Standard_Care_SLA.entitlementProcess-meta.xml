@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EntitlementProcess xmlns="http://soap.sforce.com/2006/04/metadata">
+    <name>Standard Care SLA</name>
+    <SObjectType>Case</SObjectType>
+    <active>true</active>
+    <isVersionDefault>true</isVersionDefault>
+    <versionMaster>Standard Care SLA</versionMaster>
+    <versionNumber>1</versionNumber>
+    <entryStartDateField>Case.CreatedDate</entryStartDateField>
+    <FinalMilestoneStatus>Closed</FinalMilestoneStatus>
+    <milestones>
+        <milestoneName>First_Response</milestoneName>
+        <timeTriggers>
+            <timeTrigger>
+                <minutesToMilestone>60</minutesToMilestone>
+            </timeTrigger>
+        </timeTriggers>
+    </milestones>
+    <milestones>
+        <milestoneName>Resolution</milestoneName>
+        <timeTriggers>
+            <timeTrigger>
+                <minutesToMilestone>1440</minutesToMilestone>
+            </timeTrigger>
+        </timeTriggers>
+    </milestones>
+    <description>Flat SLA applied to every Case via EntitlementAssignmentService: 60 minutes to First Response, 24 hours to Resolution. A future iteration could branch by Service_Plan__c tier — kept flat for now to avoid over-building milestone variants before there's a second tier to justify them.</description>
+</EntitlementProcess>

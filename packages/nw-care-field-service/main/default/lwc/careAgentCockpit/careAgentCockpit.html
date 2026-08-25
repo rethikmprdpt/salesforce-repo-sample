@@ -1,0 +1,32 @@
+<template>
+    <lightning-card title="Care Agent Cockpit" icon-name="standard:service_report">
+        <div class="slds-p-horizontal_medium">
+            <template if:true={error}>
+                <p class="slds-text-color_error">Unable to load case context.</p>
+            </template>
+
+            <template if:true={caseRecord}>
+                <p><strong>{caseRecord.CaseNumber}</strong> — {caseRecord.Subject} ({caseRecord.Status})</p>
+
+                <h3 class="slds-text-heading_small slds-m-top_medium">Active Subscriptions</h3>
+                <template if:false={hasSubscriptions}>
+                    <p>No active subscriptions on this account.</p>
+                </template>
+                <template for:each={subscriptions} for:item="sub">
+                    <p key={sub.Id}>{sub.Service_Plan__r.Name} — {sub.Status__c}</p>
+                </template>
+
+                <h3 class="slds-text-heading_small slds-m-top_medium">SLA Milestones</h3>
+                <template if:false={hasMilestones}>
+                    <p>No milestones on this case yet.</p>
+                </template>
+                <template for:each={milestones} for:item="milestone">
+                    <p key={milestone.Id}>
+                        {milestone.MilestoneType.Name} — due {milestone.TargetDate}
+                        <template if:true={milestone.IsCompleted}> (met)</template>
+                    </p>
+                </template>
+            </template>
+        </div>
+    </lightning-card>
+</template>
